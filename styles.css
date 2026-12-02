@@ -1,0 +1,10 @@
+.search {
+    align-items: center;
+}
+
+.searchbar {
+    width: 300%;
+    padding: 12 px;
+    margin: 10 px;
+    box-sizing: border-box;
+}
