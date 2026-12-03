@@ -1,0 +1,19 @@
+.searchbar {
+    text-align: center;
+}
+
+
+input.searchbar {
+    width: 40%;
+    padding: 12px;
+    margin: 12px;
+    font-size: 12pt;
+    border-radius: 25px;
+    border: 1px solid lightgray;
+    box-sizing: border-box;
+    outline: none;
+}
+
+input.searchbar:focus {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
