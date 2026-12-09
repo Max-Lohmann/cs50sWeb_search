@@ -1,19 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>Search</title>
+        <title>Advanced Search</title>
+        <link rel="stylesheet" href="styles.css">
     </head>
     <body>
-        <div>
+        <div class="navigationbar">
+            <img src="google_logo.png">
             <a href="index.html">Search</a>
             <a href="image.html">Images</a>
         </div>
-        <form action="https://www.google.com/search">
-            <input type="text" name="as_q">
-            <input type="text" name="as_epq">
-            <input type="text" name="as_eq">
-            <input type="text" name="as_sitesearch">
-            <input type="submit" value="Google Search">
-        </form>
+        <div class="advancedbox">
+            <div>
+                <h1>Advanced Search</h1>
+            </div>
+            <div>
+                <div style="padding: 0px; margin: 0px; background-color: brown;">
+                <h2>Search pages that</h2>
+                </div>
+                <form action="https://www.google.com/search">
+                    <div class="inputbox">
+                        <div>
+                            <p>All these words contain:</p>
+                        </div>
+                        <div>
+                            <input type="text" name="as_q">
+                        </div> 
+                    </div>
+                    <div class="inputbox">
+                        <div>
+                            <p>Contains exactly this word or phrase:</p>
+                        </div>
+                        <div> 
+                            <input type="text" name="as_epq">
+                        </div>  
+                    </div>
+                    <div class="inputbox">
+                        <div>
+                            <p>none of these words are included:</p>
+                        </div>
+                        <div>
+                            <input type="text" name="as_eq">
+                        </div>  
+                    </div>
+                    <div class="inputbox">
+                        <div>
+                            <p>Website or domain:</p>
+                        </div>
+                        <div>
+                            <input type="text" name="as_sitesearch">
+                        </div>  
+                    </div>
+                    <div class="submitbutton">
+                        <input type="submit" value="Advanced Search">
+                    </div>    
+                </form>
+            </div>
+        </div>
     </body>
 </html>
